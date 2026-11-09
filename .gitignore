@@ -1,0 +1,27 @@
+# Build directories
+bin/
+obj/
+build/
+
+# AVR-GCC / Assembler / Linker artifacts
+*.o
+*.d
+*.a
+*.elf
+*.hex
+*.eep
+*.lss
+*.sym
+*.map
+*.lst
+*.srec
+*.bin
+
+# Temporary / Backup / Agent files
+*~
+*.bak
+*.patch
+*.swp
+.vscode/
+.agents/*
+!.agents/skills/
